@@ -57,6 +57,16 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    title: "Site de Vendas de Ingressos e Painel Administrativo",
+    description:
+      "Site de venda de ingressos do espetáculo O Quebra-nozes, do Studio MAB, com pagamento por Pix e cartão confirmado automaticamente. Depois do pagamento, cada pessoa recebe o ingresso com QR code, em PDF por e-mail. O painel administrativo mostra o histórico de vendas e lê os ingressos na entrada do evento.",
+    tags: ["JavaScript", "Cloudflare Pages", "D1 (SQL)", "Mercado Pago", "InfinitePay"],
+    status: "Concluído",
+    category: "Projeto real",
+    image: "/projects/ingressos.png",
+    demoUrl: "https://quebra-nozes-ingressos.pages.dev/",
+  },
+  {
     title: "Página de Vendas da Thaiane Ferreira",
     description:
       "Página criada para a consultora Thaiane Ferreira reunir em um só endereço o acesso às suas lojas virtuais Natura e Avon, aos produtos a pronta entrega (individuais, kits e lembrancinhas) e ao seu trabalho de papelaria. Pensada para o celular, deixa as informações à vista e dá autonomia para o cliente encontrar o que precisa e fazer o pedido com agilidade.",
